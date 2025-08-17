@@ -5,7 +5,7 @@ a differentiable wonderland" by Simone Scardapane.
 
 Here is the underlying equation of backpropogation, where to find the gradient of weight in layer 'i'
 with respect to target, 'y', we need, input gradients of all previous layers multiplied by the weight gradient 
-of the current layer 'l'.
+of the current layer 'i'.
 
 ![Formula from Simone Scardapane's book](img.png)
 
