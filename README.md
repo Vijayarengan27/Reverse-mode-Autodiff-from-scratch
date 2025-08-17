@@ -1,4 +1,4 @@
-## Reverse Mode Automatic differentiation from scratch
+# Reverse Mode Automatic differentiation from scratch
 
 This project is influenced by micrograd from Andrej Karpathy and from the book "Alice's adventures in
 a differentiable wonderland" by Simone Scardapane.
@@ -13,13 +13,13 @@ Here I have attempted to recreate the reverse mode automatic differentiation met
 in a neural network.
 But instead of having data as nodes, I have made Operations as nodes, with gradients calculated for them.
 
-# So far, these operations have been created:
+## So far, these operations have been created:
 -Linear layer
 -ReLU activation
 -MSE loss
 -Branching operations (Additions, etc.)
 
 
-# Status
+## Status
 Work in progress, code coming soon!
 
